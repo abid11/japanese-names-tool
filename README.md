@@ -1,2 +1,5 @@
-# cps-test-tool
-Free CPS Test - measure clicks per second in 1, 5, 10, 30 and 60 second tests with history and graph.
+# japanese-names-tool
+
+Free Japanese name generator - male, female and unisex names with kanji and meanings, with copy buttons.
+
+Live: https://japanese-names-tool.vercel.app/
